@@ -1,21 +1,20 @@
-Package: com.jzksnsjswkw.pusher-rootless
-Name: Pusher-rootless
-Version: 3.0.2
+Package: com.jzksnsjswkw.pusher
+Name: Pusher
+Version: 3.1.0
 Provides: com.jzksnsjswkw.pusher
-Architecture: iphoneos-arm64
+Architecture: iphoneos-arm
 Section: Tweaks
 Priority: optional
 Maintainer: jzksnsjswkw
-Installed-Size: 7596
-Depends: mobilesubstrate, firmware (>= 15.0), com.opa334.altlist
+Installed-Size: 11420
+Depends: mobilesubstrate, firmware (>= 13.0), com.opa334.altlist
 Icon: https://jzksnsjswkw.github.io/repo/pusher.png
 Depiction: https://jzksnsjswkw.github.io/repo/
 Author: jzksnsjswkw <214893178@qq.com>
-Sileodepiction: https://jzksnsjswkw.github.io/repo/depiction/pusher.json
-Filename: https://github.com/jzksnsjswkw/Pusher-rootless/releases/download/v3.0.2/com.jzksnsjswkw.pusher-rootless_3.0.2_iphoneos-arm64.deb
-Size: 4399850
-MD5sum: 7bc6ab186dea9c7730a883dd598b3597
-SHA256: 1b68048e1b6e0b6bad1f2555d6001703047cb837162f25b926a8f61f14a84a05
+Filename: https://github.com/jzksnsjswkw/Pusher-rootless/releases/download/v3.1.0/com.jzksnsjswkw.pusher_3.1.0_iphoneos-arm.deb
+Size: 4947448
+MD5sum: 1693a003015c48a9c4153dc0b5b965ab
+SHA256: 6d500f68daabc2775b3703b3b44fe652241601f01112368424da246680267e12
 Description: 将通知转发到其他设备
  将收到的通知转发到你想要的地方，还可以根据关键字拦截通知
  .
@@ -24,22 +23,46 @@ Description: 将通知转发到其他设备
 
 Package: com.jzksnsjswkw.pusher-rootless
 Name: Pusher-rootless
-Version: 3.0.2
+Version: 3.1.0
 Provides: com.jzksnsjswkw.pusher
-Architecture: iphoneos-arm64e
+Architecture: iphoneos-arm64
 Section: Tweaks
 Priority: optional
 Maintainer: jzksnsjswkw
-Installed-Size: 7740
+Installed-Size: 11388
 Depends: mobilesubstrate, firmware (>= 15.0), com.opa334.altlist
 Icon: https://jzksnsjswkw.github.io/repo/pusher.png
 Depiction: https://jzksnsjswkw.github.io/repo/
 Author: jzksnsjswkw <214893178@qq.com>
 Sileodepiction: https://jzksnsjswkw.github.io/repo/depiction/pusher.json
-Filename: https://github.com/jzksnsjswkw/Pusher-rootless/releases/download/v3.0.2/com.jzksnsjswkw.pusher-rootless_3.0.2_iphoneos-arm64e.deb
-Size: 4415030
-MD5sum: 4ea969938f405e8bb5e060b83017c698
-SHA256: ca1ea42f9c1e3027ea7eca67dee69210f69017b51b3a346667a65599c15c0d07
+Filename: https://github.com/jzksnsjswkw/Pusher-rootless/releases/download/v3.1.0/com.jzksnsjswkw.pusher-rootless_3.1.0_iphoneos-arm64.deb
+Size: 4913274
+MD5sum: 386e2379baa5078fc1faf5c1398d1654
+SHA256: bcd53ab492951e2b67d6196c312956e7657e80c6a810dacd8fa2869a94b2fdf8
+Description: 将通知转发到其他设备
+ 将收到的通知转发到你想要的地方，还可以根据关键字拦截通知
+ .
+ - 将通知转发到 Bark、钉钉、企业微信、飞书、邮件、Gotify、Webhook 等
+ - 写 JavaScript 自定义转发服务
+
+Package: com.jzksnsjswkw.pusher-rootless
+Name: Pusher-rootless
+Version: 3.1.0
+Provides: com.jzksnsjswkw.pusher
+Architecture: iphoneos-arm64e
+Section: Tweaks
+Priority: optional
+Maintainer: jzksnsjswkw
+Installed-Size: 11388
+Depends: mobilesubstrate, firmware (>= 15.0), com.opa334.altlist
+Icon: https://jzksnsjswkw.github.io/repo/pusher.png
+Depiction: https://jzksnsjswkw.github.io/repo/
+Author: jzksnsjswkw <214893178@qq.com>
+Sileodepiction: https://jzksnsjswkw.github.io/repo/depiction/pusher.json
+Filename: https://github.com/jzksnsjswkw/Pusher-rootless/releases/download/v3.1.0/com.jzksnsjswkw.pusher-rootless_3.1.0_iphoneos-arm64e.deb
+Size: 4911760
+MD5sum: 8997e4cb458a9b6f38f15682b584e55e
+SHA256: 8a87f93fd1ed68b0b31e53b79e946610aec71b139a689b95f164154d7235f97e
 Description: 将通知转发到其他设备
  将收到的通知转发到你想要的地方，还可以根据关键字拦截通知
  .
